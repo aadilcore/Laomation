@@ -11,7 +11,7 @@
 [![Arch](https://img.shields.io/badge/arch-arm64%20%7C%20armv7%20%7C%20x86__64-orange)](#requirements)
 [![Downloads](https://img.shields.io/github/downloads/aadilcore/Laomation/total)](https://github.com/aadilcore/Laomation/releases)
 
-[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram](https://t.me/laomation)
+[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram channel](https://t.me/laomation)
 
 <img src="assets/banner.jpg" width="100%" alt="Laomation on Android">
 
@@ -85,7 +85,7 @@ Yes. The editor and export up to 720p at 24 FPS are free. VIP unlocks higher qua
 GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and `.blend`. GLB works best.
 
 **A model loads in Blender but not in Laomation. Why?**
-Export it again from Blender as GLB. If it still fails, send the file to us on [Telegram](https://t.me/laomation).
+Export it again from Blender as GLB. If it still fails, send the file to [@aadilop on Telegram](https://t.me/aadilop).
 
 **How do I cancel VIP?**
 VIP is billed through Whop. Open **More → VIP → Cancel subscription** in the app, or see [laomation.com/help#cancel](https://laomation.com/help#cancel).
@@ -97,7 +97,8 @@ Ask within 4 days of the payment. See the [refund policy](https://laomation.com/
 
 - Help: [laomation.com/help](https://laomation.com/help)
 - Contact: [laomation.com/contact](https://laomation.com/contact)
-- Telegram: [t.me/laomation](https://t.me/laomation)
+- Direct support: [t.me/aadilop](https://t.me/aadilop)
+- Telegram channel (news and updates): [t.me/laomation](https://t.me/laomation)
 - Instagram: [@laomation](https://www.instagram.com/laomation) · YouTube: [@laomation](https://www.youtube.com/@laomation) · TikTok: [@laomation](https://www.tiktok.com/@laomation)
 
 Please report bugs in [Issues](https://github.com/aadilcore/Laomation/issues). Include your phone model, Android version, and the model file or steps that cause the problem.
