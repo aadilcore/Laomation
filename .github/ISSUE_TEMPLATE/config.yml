@@ -6,3 +6,6 @@ contact_links:
   - name: Billing and refunds
     url: https://laomation.com/contact
     about: Payment questions go here, not in Issues
+  - name: Direct support on Telegram
+    url: https://t.me/aadilop
+    about: Message Aadil directly
