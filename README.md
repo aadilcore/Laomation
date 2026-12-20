@@ -29,7 +29,7 @@
 - **Model viewer.** Look at any model with picture or 360° backgrounds, overlays and lighting, and save a picture.
 - **Lights, glow and camera.** Camera shots and eight video ratios.
 - **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS.
-- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project.
+- **AI editing through MCP.** Let Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project.
 - **Project backups.** Save and share whole projects as `.lao` files.
 
 ## Screenshots
