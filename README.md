@@ -26,7 +26,7 @@
 - **Rig posing.** Pick any bone and turn it on X, Y or Z. Save poses and moves and reuse them on other characters.
 - **Life motion and lip sync.** Add breathing and small idle movement, and sync a mouth to sound.
 - **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and Blender `.blend` files.
-- **Store.** Free and VIP models, 360° images, pictures, animations and projects. Download, open in a project, or upload your own.
+- **Store.** Free and VIP models, 360° images, pictures, animations and projects. Filter by category, free or VIP, licence and quality, in the Store or straight from the editor. Download, open in a project, or upload your own.
 - **Model viewer.** Look at any model with picture or 360° backgrounds, overlays and lighting, and save a picture.
 - **Lights, glow and camera.** Camera shots and eight video ratios.
 - **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS. Export the whole video or only part of it.
