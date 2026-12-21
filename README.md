@@ -21,16 +21,17 @@
 
 ## Features
 
-- **Timeline editor.** Camera, scene and model tracks with keyframes and easing. Scrub, step frame by frame, undo and redo.
+- **Timeline editor.** Camera, scene and model tracks with keyframes and easing. Clips snap to each other and to the playhead. Scrub, step frame by frame, undo and redo.
+- **Keyboard and mouse.** Space to play, arrow keys to step frames and seconds, K to key, Ctrl + Z / Y to undo and redo, Ctrl + D to duplicate, and the mouse wheel to scroll and zoom the timeline.
 - **Rig posing.** Pick any bone and turn it on X, Y or Z. Save poses and moves and reuse them on other characters.
 - **Life motion and lip sync.** Add breathing and small idle movement, and sync a mouth to sound.
 - **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and Blender `.blend` files.
 - **Store.** Free and VIP models, 360° images, pictures, animations and projects. Download, open in a project, or upload your own.
 - **Model viewer.** Look at any model with picture or 360° backgrounds, overlays and lighting, and save a picture.
 - **Lights, glow and camera.** Camera shots and eight video ratios.
-- **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS.
-- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project.
-- **Project backups.** Save and share whole projects as `.lao` files.
+- **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS. Export the whole video or only part of it.
+- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project. The AI can also read where every object is, test poses before keying them, and find the beats in your music.
+- **Project backups.** Save and share whole projects as `.lao` files. Store models in a shared project download again on the other phone.
 
 ## Screenshots
 
@@ -73,13 +74,14 @@ Step by step guides: [laomation.com/docs](https://laomation.com/docs/)
 | Textures | Compressed | Original |
 | VIP models in the Store | No | Yes |
 | AI editing (MCP) | No | Yes |
+| Watermark and end screen | Small Laomation.com badge and a 3 s end screen | None (or turn the badge on) |
 
 Plans: [laomation.com/plans](https://laomation.com/plans.html). You can cancel any time: [how to cancel](https://laomation.com/help#cancel).
 
 ## FAQ
 
 **Is it free?**
-Yes. The editor and export up to 720p at 24 FPS are free. VIP unlocks higher quality and VIP Store items.
+Yes. The editor and export up to 720p at 24 FPS are free. Free videos have a small Laomation.com badge and a 3 second end screen. VIP removes both and unlocks higher quality and VIP Store items.
 
 **Which 3D files can I import?**
 GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and `.blend`. GLB works best.
