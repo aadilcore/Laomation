@@ -11,7 +11,7 @@
 [![Arch](https://img.shields.io/badge/arch-arm64%20%7C%20armv7%20%7C%20x86__64-orange)](#requirements)
 [![Downloads](https://img.shields.io/github/downloads/aadilcore/Laomation/total)](https://github.com/aadilcore/Laomation/releases)
 
-[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram channel](https://t.me/laomation)
+[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [MediaFire mirror](https://www.mediafire.com/file/6z0hzjdogj0hgzy/Laomation_v0.1.3_Official.apk/file) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram channel](https://t.me/laomation)
 
 <img src="assets/banner.jpg" width="100%" alt="Laomation on Android">
 
@@ -25,12 +25,12 @@
 - **Keyboard and mouse.** Space to play, arrow keys to step frames and seconds, K to key, Ctrl + Z / Y to undo and redo, Ctrl + D to duplicate, and the mouse wheel to scroll and zoom the timeline.
 - **Rig posing.** Pick any bone and turn it on X, Y or Z. Save poses and moves and reuse them on other characters.
 - **Life motion and lip sync.** Add breathing and small idle movement, and sync a mouth to sound.
-- **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and Blender `.blend` files.
-- **Store.** Free and VIP models, 360° images, pictures, animations and projects. Filter by category, free or VIP, licence and quality, in the Store or straight from the editor. Download, open in a project, or upload your own.
-- **Model viewer.** Look at any model with picture or 360° backgrounds, overlays and lighting, and save a picture.
-- **Lights, glow and camera.** Camera shots and eight video ratios.
+- **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS, USDZ, BVH, MikuMikuDance `.pmx` and Blender `.blend` files, or a ZIP with the textures.
+- **Store.** Models, 360° images, pictures, animations and projects. Filter by category, licence and quality, in the Store or straight from the editor. Download, open in a project, or upload your own.
+- **Model viewer.** Look at any model with picture or 360° backgrounds, pick a canvas such as 1:1 or 9:16, and save a picture.
+- **Lights, glow and camera.** Camera shots, eight video ratios, background blur with automatic focus, and glows from soft outlines to a Power aura that wraps a character in energy flames.
 - **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS. Export the whole video or only part of it.
-- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project. The AI can also read where every object is, test poses before keying them, and find the beats in your music.
+- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project. The AI can also read where every object is, test poses before keying them, and find the beats in your music. Undo everything it changed with one tap.
 - **Project backups.** Save and share whole projects as `.lao` files. Store models in a shared project download again on the other phone.
 
 ## Screenshots
@@ -62,38 +62,23 @@ A phone with 4 GB of RAM or more is best for big scenes and 4K export.
 
 Step by step guides: [laomation.com/docs](https://laomation.com/docs/)
 
-## Free and VIP
+## Free right now
 
-| | Free | VIP |
-|---|---|---|
-| Editor, rig posing, timeline | Yes | Yes |
-| Export resolution | 480p, 720p | 1080p up to 4K |
-| Frame rate | 10, 15, 24 FPS | 30 FPS up to 120 FPS |
-| Export quality | Low, Standard | High, Ultra |
-| Anti-aliasing and shadows | Basic | MSAA + FXAA, Ultra and Custom shadows |
-| Textures | Compressed | Original |
-| VIP models in the Store | No | Yes |
-| AI editing (MCP) | No | Yes |
-| Watermark and end screen | Small Laomation.com badge and a 3 s end screen | None (or turn the badge on) |
-
-Plans: [laomation.com/plans](https://laomation.com/plans.html). You can cancel any time: [how to cancel](https://laomation.com/help#cancel).
+Every feature is free at the moment: the whole editor, the Store, export up to 4K at 120 FPS, project backups and AI editing. Just sign in with Google.
 
 ## FAQ
 
 **Is it free?**
-Yes. The editor and export up to 720p at 24 FPS are free. Free videos have a small Laomation.com badge and a 3 second end screen. VIP removes both and unlocks higher quality and VIP Store items.
+Yes. Right now every feature is free.
 
 **Which 3D files can I import?**
-GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS and `.blend`. GLB works best.
+GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS, USDZ, BVH, `.pmx` and `.blend`, also as a ZIP with textures. GLB works best.
 
 **A model loads in Blender but not in Laomation. Why?**
 Export it again from Blender as GLB. If it still fails, send the file to [@aadilop on Telegram](https://t.me/aadilop).
 
-**How do I cancel VIP?**
-VIP is billed through Whop. Open **More → VIP → Cancel subscription** in the app, or see [laomation.com/help#cancel](https://laomation.com/help#cancel).
-
-**Can I get a refund?**
-Ask within 4 days of the payment. See the [refund policy](https://laomation.com/refund.html).
+**I already have a paid subscription. How do I cancel it?**
+See [laomation.com/help#cancel](https://laomation.com/help#cancel).
 
 ## Support
 
@@ -101,7 +86,7 @@ Ask within 4 days of the payment. See the [refund policy](https://laomation.com/
 - Contact: [laomation.com/contact](https://laomation.com/contact)
 - Direct support: [t.me/aadilop](https://t.me/aadilop)
 - Telegram channel (news and updates): [t.me/laomation](https://t.me/laomation)
-- Instagram: [@laomation](https://www.instagram.com/laomation) · YouTube: [@laomation](https://www.youtube.com/@laomation) · TikTok: [@laomation](https://www.tiktok.com/@laomation)
+- Instagram: [@laomation](https://www.instagram.com/laomation) · YouTube: [@laomation](https://www.youtube.com/@laomation) · TikTok: [@laomation0](https://www.tiktok.com/@laomation0)
 
 Please report bugs in [Issues](https://github.com/aadilcore/Laomation/issues). Include your phone model, Android version, and the model file or steps that cause the problem.
 
