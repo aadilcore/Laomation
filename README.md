@@ -11,7 +11,7 @@
 [![Arch](https://img.shields.io/badge/arch-arm64%20%7C%20armv7%20%7C%20x86__64-orange)](#requirements)
 [![Downloads](https://img.shields.io/github/downloads/aadilcore/Laomation/total)](https://github.com/aadilcore/Laomation/releases)
 
-[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [MediaFire mirror](https://www.mediafire.com/file/6z0hzjdogj0hgzy/Laomation_v0.1.3_Official.apk/file) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram channel](https://t.me/laomation)
+[**⬇ Download the latest APK**](https://github.com/aadilcore/Laomation/releases/latest) · [MediaFire mirror](https://www.mediafire.com/file/la8heaz7mb3js9t/Laomation_v0.1.4_Official.apk/file) · [Website](https://laomation.com) · [Docs](https://laomation.com/docs/) · [Telegram channel](https://t.me/laomation)
 
 <img src="assets/banner.jpg" width="100%" alt="Laomation on Android">
 
@@ -24,13 +24,15 @@
 - **Timeline editor.** Camera, scene and model tracks with keyframes and easing. Clips snap to each other and to the playhead. Scrub, step frame by frame, undo and redo.
 - **Keyboard and mouse.** Space to play, arrow keys to step frames and seconds, K to key, Ctrl + Z / Y to undo and redo, Ctrl + D to duplicate, and the mouse wheel to scroll and zoom the timeline.
 - **Rig posing.** Pick any bone and turn it on X, Y or Z. Save poses and moves and reuse them on other characters.
+- **Hair and cloth physics.** Hair, skirts and coats of MikuMikuDance `.pmx` characters swing with the movement. Make them calmer or looser, add wind, and key every setting.
 - **Life motion and lip sync.** Add breathing and small idle movement, and sync a mouth to sound.
-- **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS, USDZ, BVH, MikuMikuDance `.pmx` and Blender `.blend` files, or a ZIP with the textures.
+- **Import almost anything.** GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS, USDZ, BVH, MikuMikuDance `.pmx` and Blender `.blend` files, or a ZIP with the textures. A ZIP with several models adds each one as its own object.
+- **3D text and cut-outs.** Give text, pictures and videos real thickness. See-through PNGs become cut-outs.
 - **Store.** Models, 360° images, pictures, animations and projects. Filter by category, licence and quality, in the Store or straight from the editor. Download, open in a project, or upload your own.
-- **Model viewer.** Look at any model with picture or 360° backgrounds, pick a canvas such as 1:1 or 9:16, and save a picture.
+- **Model viewer.** Look at one or more models side by side, light them, move and pose them, put a picture or a 360° view behind them, pick a canvas such as 1:1 or 9:16, and save a picture.
 - **Lights, glow and camera.** Camera shots, eight video ratios, background blur with automatic focus, and glows from soft outlines to a Power aura that wraps a character in energy flames.
 - **Video export.** MP4 with sound, from 480p up to 4K at up to 120 FPS. Export the whole video or only part of it.
-- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project. The AI can also read where every object is, test poses before keying them, and find the beats in your music. Undo everything it changed with one tap.
+- **AI editing through MCP.** Let Claude, Cursor, VS Code or any MCP client look at frames, pose models and animate the camera in your project. The AI can also read where every object is, test poses before keying them, find the beats in your music, and control hair and cloth physics. Undo everything it changed with one tap.
 - **Project backups.** Save and share whole projects as `.lao` files. Store models in a shared project download again on the other phone.
 
 ## Screenshots
@@ -56,7 +58,7 @@ A phone with 4 GB of RAM or more is best for big scenes and 4K export.
 
 ## Install
 
-1. Download `Laomation_vX.Y.Z_Official.apk` from the [latest release](https://github.com/aadilcore/Laomation/releases/latest) or from [laomation.com](https://laomation.com/download.html).
+1. Download `Laomation_vX.Y.Z_Official.apk` from the [latest release](https://github.com/aadilcore/Laomation/releases/latest) or from [laomation.com](https://laomation.com/download).
 2. Open the file and allow **Install unknown apps** for your browser or file manager if Android asks.
 3. Open Laomation, sign in with Google, and tap **New project**.
 
@@ -73,6 +75,9 @@ Yes. Right now every feature is free.
 
 **Which 3D files can I import?**
 GLB, glTF, FBX, OBJ, DAE, STL, PLY, 3DS, USDZ, BVH, `.pmx` and `.blend`, also as a ZIP with textures. GLB works best.
+
+**Can I use MMD models?**
+Yes. Import the ZIP with the `.pmx` and its textures. See [MMD on Android](https://laomation.com/docs/mmd).
 
 **A model loads in Blender but not in Laomation. Why?**
 Export it again from Blender as GLB. If it still fails, send the file to [@aadilop on Telegram](https://t.me/aadilop).
@@ -93,6 +98,6 @@ Please report bugs in [Issues](https://github.com/aadilcore/Laomation/issues). I
 ## Legal
 
 This repository hosts release builds only. Source code is not published.
-[Privacy policy](https://laomation.com/privacy.html) · [Terms](https://laomation.com/terms.html)
+[Privacy policy](https://laomation.com/privacy) · [Terms](https://laomation.com/terms)
 
 © 2026 Laomation. All rights reserved.
